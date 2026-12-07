@@ -17,7 +17,7 @@ This is an entry-level guide. Prerequisite skills include using the command line
 
 ## Before you begin
 
-* Access to **Next-Gen Trust Security** on Strata Cloud Manager, and a registered service account with permission to manage certificates. See the [Palo Alto Networks service account documentation](https://pan.dev/scm/docs/service-accounts/). Note the service account's **Client ID**, **Client Secret**, **Token URL**, and **Scope** (`tsg_id:<TSG_ID>`).
+* Access to **Next-Gen Trust Security** on Strata Cloud Manager, and a registered service account with permission to manage certificates. See the [Palo Alto Networks service account documentation](https://app.gitbook.com/s/q1x95ylgss6wp0JkicqK/guides/get-started/service-accounts). Note the service account's **Client ID**, **Client Secret**, **Token URL**, and **Scope** (`tsg_id:<TSG_ID>`).
 * A Certificate Issuing Template configured for your tenant, and its API alias (used as the playbook `zone`).
 * A Linux client where a basic NGINX web server can be installed (this guide uses Ubuntu 22.04). vCert is also available for Windows and macOS, but steps will vary.
 

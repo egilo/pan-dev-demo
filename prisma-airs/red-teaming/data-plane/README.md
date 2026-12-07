@@ -6,7 +6,7 @@ description: "Run red teaming scans and retrieve reports and attack details."
 # Data Plane API
 
 The Data Plane supports scan execution, monitoring, and reporting operations. It provides endpoints for running scans, retrieving attack details, and generating reports. 
-For instructions on how to obtain an OAuth 2.0 token, see the [Access Tokens](https://pan.dev/scm/docs/access-tokens/) section.
+For instructions on how to obtain an OAuth 2.0 token, see the [Access Tokens](https://app.gitbook.com/s/q1x95ylgss6wp0JkicqK/guides/get-started/access-tokens) section.
 
 ### Key Capabilities
 

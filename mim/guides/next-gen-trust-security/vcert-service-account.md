@@ -10,7 +10,7 @@ This guide shows how to use [vCert](https://github.com/Venafi/vcert) with a Next
 
 * vCert installed on your host (available for Linux, Windows, and macOS — [download here](https://github.com/Venafi/vcert/releases/latest)).
 * The NGTS API reachable from your system: `https://api.strata.paloaltonetworks.com/ngts`.
-* A registered Strata/NGTS service account granted permission to manage certificates. See the [Palo Alto Networks service account documentation](https://pan.dev/scm/docs/service-accounts/). From the service account, note its **Client ID**, **Client Secret**, **Token URL**, and **Scope**.
+* A registered Strata/NGTS service account granted permission to manage certificates. See the [Palo Alto Networks service account documentation](https://app.gitbook.com/s/q1x95ylgss6wp0JkicqK/guides/get-started/service-accounts). From the service account, note its **Client ID**, **Client Secret**, **Token URL**, and **Scope**.
 * A Certificate Issuing Template configured for your tenant, and its **API alias** (used as the vCert zone).
 
 {% hint style="info" %}

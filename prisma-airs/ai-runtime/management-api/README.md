@@ -25,7 +25,7 @@ This API uses OAuth 2.0 bearer token authentication, and your token must be incl
 Authorization: Bearer YOUR_TOKEN_HERE
 ```
 
-For instructions on how to obtain an OAuth 2.0 token, see the [Access Tokens](https://pan.dev/scm/docs/access-tokens/) section.
+For instructions on how to obtain an OAuth 2.0 token, see the [Access Tokens](https://app.gitbook.com/s/q1x95ylgss6wp0JkicqK/guides/get-started/access-tokens) section.
 
 ## API Categories
 
@@ -42,7 +42,7 @@ The Management APIs consist of the following categories:
 
 ## Prerequisites to Use the Management APIs
 
-The following workflow lists the steps for setting up and using Prisma AIRS Management APIs. For detailed steps, refer to the [Strata Cloud Management APIs](https://pan.dev/scm/docs/getstarted/) documentation.
+The following workflow lists the steps for setting up and using Prisma AIRS Management APIs. For detailed steps, refer to the [Strata Cloud Management APIs](https://app.gitbook.com/s/q1x95ylgss6wp0JkicqK/guides/get-started) documentation.
 
 1. **Configure an Identity**: Set up a user role or service account in Strata Cloud Manager to act as the identity for your application or script.
 2. **Create Roles**: Use [predefined roles](rbac-roles.md) or create [custom roles](rbac-roles.md) and assign them to the identity you configured in the "Configure an Identity" step.

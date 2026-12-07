@@ -11,7 +11,7 @@ Prisma AIRS AI Supply Chain Security lets customers scan AI artifacts, such as m
 
 - **Base URL:** All interactions with the Prisma AIRS AI Supply Chain Security APIs must be directed at the following base URL to be routed appropriately. The base URL is: `https://api.sase.paloaltonetworks.com/aims`
 
-- **Authentication:** All Supply Chain Security APIs require OAuth2 bearer tokens for proper authentication. The format of the bearer token follows the standard authorization header: `Authorization: Bearer YOUR_TOKEN_HERE`. For instructions on how to obtain an OAuth 2.0 token, see the [Access Tokens](https://pan.dev/scm/docs/access-tokens/) section.
+- **Authentication:** All Supply Chain Security APIs require OAuth2 bearer tokens for proper authentication. The format of the bearer token follows the standard authorization header: `Authorization: Bearer YOUR_TOKEN_HERE`. For instructions on how to obtain an OAuth 2.0 token, see the [Access Tokens](https://app.gitbook.com/s/q1x95ylgss6wp0JkicqK/guides/get-started/access-tokens) section.
 
 ## API Architecture
 
