@@ -46,7 +46,7 @@ Find comprehensive developer documentation, API references, SDKs, and guides for
 
 ## Developer docs and API references
 
-<table data-view="cards" data-card-size="large">
+<table data-view="cards">
   <thead>
     <tr>
       <th></th>
