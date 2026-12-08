@@ -1,4 +1,5 @@
 ---
+description: "HTTP status and error codes returned by the AI Runtime Scan API, with the error response format."
 icon: triangle-exclamation
 ---
 

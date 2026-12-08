@@ -1,4 +1,5 @@
 ---
+description: "HTTP status codes and error responses for the AI Model Security Management Plane and Data Plane APIs."
 icon: triangle-exclamation
 ---
 

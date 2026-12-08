@@ -1,3 +1,7 @@
+---
+description: "Synchronous inline scans with the AI Runtime Python SDK: prompt injection, malicious URLs, DLP and more."
+---
+
 # AI Runtime Python SDK: inline usage
 
 This page covers the key use cases of the Prisma AIRS AI Runtime API Python SDK inline scan types with synchronous and asynchronous methods.

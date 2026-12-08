@@ -1,4 +1,5 @@
 ---
+description: "Share configuration snippets across Strata Cloud Manager and Prisma Access tenants with the Snippet Sharing APIs."
 icon: share-nodes
 ---
 

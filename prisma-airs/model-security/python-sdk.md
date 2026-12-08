@@ -1,4 +1,5 @@
 ---
+description: "Call every AI Model Security API from Python or the CLI with the auto-generated model-security-client package."
 icon: python
 ---
 

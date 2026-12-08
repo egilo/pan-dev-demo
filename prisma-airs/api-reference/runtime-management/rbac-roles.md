@@ -1,4 +1,5 @@
 ---
+description: "Strata Cloud Manager roles and OAuth 2.0 scopes that control access to the AI Runtime Management API."
 icon: user-lock
 ---
 

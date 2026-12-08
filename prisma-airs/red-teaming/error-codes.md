@@ -1,4 +1,5 @@
 ---
+description: "HTTP status and error codes returned by the AI Red Teaming APIs, with the error response format."
 icon: triangle-exclamation
 ---
 

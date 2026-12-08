@@ -1,4 +1,5 @@
 ---
+description: "How the AI Red Teaming Management Plane and Data Plane APIs fit together: tenancy, TSG isolation, pagination and filtering."
 icon: sitemap
 ---
 
