@@ -2,7 +2,6 @@
 description: "Changes to the Next-Gen Trust Security APIs, newest first."
 icon: key
 layout:
-  width: wide
   title:
     visible: true
   description:
