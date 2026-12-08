@@ -1,5 +1,6 @@
 ---
-description: "The Trust Protection Foundation WebSDK: the REST API for Certificate Manager Self-Hosted."
+description: "Certificate Manager Self-Hosted (formerly TLS Protect Datacenter / TPP): the Trust Protection Foundation WebSDK REST API."
+keywords: ["TLS Protect", "TLS Protect Datacenter", "TPP", "Venafi", "WebSDK"]
 icon: server
 ---
 

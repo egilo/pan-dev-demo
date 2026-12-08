@@ -1,5 +1,6 @@
 ---
-description: "REST API for Certificate Manager SaaS: request, import, renew and retire certificates."
+description: "Certificate Manager SaaS (formerly TLS Protect Cloud) REST API: request, import, renew and retire certificates."
+keywords: ["TLS Protect", "TLS Protect Cloud", "Venafi", "Certificate Manager SaaS"]
 icon: cloud
 ---
 

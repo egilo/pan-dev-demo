@@ -8,7 +8,7 @@ API Reference: https://pan.dev/prisma-airs/api/airuntimesecurity/prismaairsmanag
 
 ### Create New API Key
 
-[Create a new API key](../management-api/README.md) for your customer application with specified rotation settings.
+[Create a new API key](../../api-reference/runtime-management/README.md) for your customer application with specified rotation settings.
 
 **Synchronous Example:**
 
@@ -51,7 +51,7 @@ print(f"API Key ID: {response}")
 
 ### Retrieve API Keys (with pagination)
 
-[Retrieve all API keys.](../management-api/README.md)
+[Retrieve all API keys.](../../api-reference/runtime-management/README.md)
 
 **Synchronous Example:**
 
@@ -72,7 +72,7 @@ print(f"API Keys Response: {api_keys_response}")
 
 ### Regenerate API Key
 
-[Regenerate an existing API key with new rotation settings.](../management-api/README.md)
+[Regenerate an existing API key with new rotation settings.](../../api-reference/runtime-management/README.md)
 
 **Synchronous Example:**
 
@@ -100,7 +100,7 @@ print(f"New API Key Secret: {regenerate_response}")
 
 ### Delete API Key
 
-[Delete an API key by its name.](../management-api/README.md)
+[Delete an API key by its name.](../../api-reference/runtime-management/README.md)
 
 **Synchronous Example:**
 
@@ -128,7 +128,7 @@ API Reference: https://pan.dev/prisma-airs/api/airuntimesecurity/prismaairsmanag
 
 ### Create New AI Security Profile
 
-[Create a new AI security profile with comprehensive policy configuration.](../management-api/README.md)
+[Create a new AI security profile with comprehensive policy configuration.](../../api-reference/runtime-management/README.md)
 
 **Synchronous Example:**
 
@@ -191,7 +191,7 @@ print(f"Profile ID: {create_response}")
 
 ### Retrieve AI Security Profiles (with pagination)
 
-[Retrieve all AI security profiles with pagination support.](../management-api/README.md)
+[Retrieve all AI security profiles with pagination support.](../../api-reference/runtime-management/README.md)
 
 **Synchronous Example:**
 
@@ -212,7 +212,7 @@ print(f"AI Security Profiles Response: {profiles_response}")
 
 ### Update AI Security Profile
 
-[Update an existing AI security profile by its ID.](../management-api/README.md)
+[Update an existing AI security profile by its ID.](../../api-reference/runtime-management/README.md)
 
 **Synchronous Example:**
 
@@ -260,7 +260,7 @@ print(f"Updated Profile: {update_response}")
 
 ### Delete AI Security Profile
 
-[Delete an AI security profile by its ID.](../management-api/README.md)
+[Delete an AI security profile by its ID.](../../api-reference/runtime-management/README.md)
 
 **Synchronous Example:**
 
@@ -282,7 +282,7 @@ print(f"Deletion response: {delete_response}")
 
 ### Force Delete AI Security Profile
 
-[Force delete an AI security profile, bypassing validation checks.](../management-api/README.md)
+[Force delete an AI security profile, bypassing validation checks.](../../api-reference/runtime-management/README.md)
 
 **Synchronous Example:**
 
@@ -310,7 +310,7 @@ API Reference: https://pan.dev/prisma-airs/api/airuntimesecurity/prismaairsmanag
 
 ### Create New Custom Topic
 
-[Create a new custom topic for data classification.](../management-api/README.md)
+[Create a new custom topic for data classification.](../../api-reference/runtime-management/README.md)
 
 **Synchronous Example:**
 
@@ -349,7 +349,7 @@ print(f"Topic ID: {create_response}")
 
 ### Retrieve All Custom Topics (with pagination)
 
-[Retrieve all custom topics with pagination support.](../management-api/README.md)
+[Retrieve all custom topics with pagination support.](../../api-reference/runtime-management/README.md)
 
 **Synchronous Example:**
 
@@ -373,7 +373,7 @@ print(f"Custom Topics Response: {topics_response}")
 
 ### Modify Custom Topic Details
 
-[Modify an existing custom topic with updated details.](../management-api/README.md)
+[Modify an existing custom topic with updated details.](../../api-reference/runtime-management/README.md)
 
 **Synchronous Example:**
 
@@ -414,7 +414,7 @@ print(f"Modified Topic: {modify_response}")
 
 ### Delete Custom Topic
 
-[Delete a custom topic by its ID.](../management-api/README.md)
+[Delete a custom topic by its ID.](../../api-reference/runtime-management/README.md)
 
 **Synchronous Example:**
 
@@ -436,7 +436,7 @@ print(f"Deletion response: {delete_response}")
 
 ### Force Delete Custom Topic
 
-[Force delete a custom topic, bypassing validation checks.](../management-api/README.md)
+[Force delete a custom topic, bypassing validation checks.](../../api-reference/runtime-management/README.md)
 
 **Synchronous Example:**
 
@@ -464,7 +464,7 @@ API Reference: https://pan.dev/prisma-airs/api/airuntimesecurity/prismaairsmanag
 
 ### Retrieve All Customer Applications (with pagination)
 
-[Retrieve all customer applications with pagination support.](../management-api/README.md)
+[Retrieve all customer applications with pagination support.](../../api-reference/runtime-management/README.md)
 
 **Synchronous Example:**
 
@@ -488,7 +488,7 @@ print(f"Customer Applications Response: {apps_response}")
 
 ### Update Customer Application
 
-[Update a customer application with new settings.](../management-api/README.md)
+[Update a customer application with new settings.](../../api-reference/runtime-management/README.md)
 
 **Synchronous Example:**
 
@@ -524,7 +524,7 @@ print(f"Updated App: {update_response}")
 
 ### Delete Customer Application
 
-[Delete a customer application by its name.](../management-api/README.md)
+[Delete a customer application by its name.](../../api-reference/runtime-management/README.md)
 
 **Synchronous Example:**
 
@@ -552,7 +552,7 @@ API Reference: https://pan.dev/prisma-airs/api/airuntimesecurity/prismaairsmanag
 
 ### Retrieve All DLP Profiles
 
-[Retrieve all DLP (Data Loss Prevention) profiles.](../management-api/README.md)
+[Retrieve all DLP (Data Loss Prevention) profiles.](../../api-reference/runtime-management/README.md)
 
 **Synchronous Example:**
 
@@ -575,7 +575,7 @@ API Reference: https://pan.dev/prisma-airs/api/airuntimesecurity/prismaairsmanag
 
 ### Retrieve All Deployment Profiles
 
-[Retrieve all deployment profiles.](../management-api/README.md)
+[Retrieve all deployment profiles.](../../api-reference/runtime-management/README.md)
 
 **Synchronous Example:**
 
@@ -621,7 +621,7 @@ API Reference: https://pan.dev/prisma-airs/api/airuntimesecurity/prismaairsmanag
 
 ### Generate OAuth2 Token
 
-[Generate an OAuth2 access token for an Apigee application.](../management-api/README.md)
+[Generate an OAuth2 access token for an Apigee application.](../../api-reference/runtime-management/README.md)
 
 **Synchronous Example:**
 

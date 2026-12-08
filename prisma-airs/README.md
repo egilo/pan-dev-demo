@@ -149,12 +149,12 @@ The response tells you whether to `allow` or `block`, the overall `category`, an
     <tr>
       <td><strong>Scan API</strong></td>
       <td>Sync and async scans, scan results and threat reports.</td>
-      <td><a href="ai-runtime/scan-api/README.md">scan-api</a></td>
+      <td><a href="api-reference/runtime-scan/README.md">scan-api</a></td>
     </tr>
     <tr>
       <td><strong>Runtime Management API</strong></td>
       <td>Security profiles, API keys, apps, custom topics and scan logs.</td>
-      <td><a href="ai-runtime/management-api/README.md">management-api</a></td>
+      <td><a href="api-reference/runtime-management/README.md">management-api</a></td>
     </tr>
     <tr>
       <td><strong>Red Teaming APIs</strong></td>

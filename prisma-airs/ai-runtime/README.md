@@ -10,7 +10,7 @@ description: "Secure AI applications, models, data and agents with real-time sca
 The API intercept consists of two main API categories:
 
 1. **Scan API** - With Scan APIs, you can scan prompts and responses in real-time to identify potential threats and receive threat assessments with actionable recommendations. These APIs protect your AI models, applications, datasets, and agents by programmatically scanning for threats, offering robust protection across public and private models with model-agnostic functionality. They efficiently scan for various threats, including prompt injections, insecure outputs, AI agentic threats, and sensitive data loss. To use the scan APIs, you send prompts or model responses from your application.
-2. **Management API** - Configuration and administrative APIs for managing security profiles, API keys, applications, and other settings. For complete details, see the [Management API documentation](management-api/README.md).
+2. **Management API** - Configuration and administrative APIs for managing security profiles, API keys, applications, and other settings. For complete details, see the [Management API documentation](../api-reference/runtime-management/README.md).
 
 ## Authentication
 

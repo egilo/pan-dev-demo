@@ -38,7 +38,7 @@ Use the base URL for the region you selected in your deployment profile.
 
 ## Authentication
 
-Pass your API key in the `x-pan-token` header, or an OAuth 2.0 access token as `Authorization: Bearer <token>`. See [AI Runtime: API Intercept](../README.md#authentication) for details.
+Pass your API key in the `x-pan-token` header, or an OAuth 2.0 access token as `Authorization: Bearer <token>`. See [AI Runtime: API Intercept](../../ai-runtime/README.md#authentication) for details.
 
 {% code title="Scan a prompt" %}
 ```bash

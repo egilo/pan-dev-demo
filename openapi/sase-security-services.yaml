@@ -66,6 +66,7 @@ tags:
   description: Saas Tenant Restrictions
 - name: Ssl Decryption Settings
   description: Ssl Decrypt
+  x-page-title: SSL Decryption Settings
 paths:
   /anti-spyware-profiles:
     get:
