@@ -56,6 +56,7 @@ paths:
           $ref: '#/components/responses/not_found'
         default:
           $ref: '#/components/responses/default_errors'
+      x-page-description: Retrieve a list of configuration jobs.
   '/jobs/{id}':
     get:
       tags:
@@ -83,6 +84,7 @@ paths:
           $ref: '#/components/responses/not_found'
         default:
           $ref: '#/components/responses/default_errors'
+      x-page-description: Get an existing configuration job.
   '/config-versions:load':
     post:
       tags:
@@ -110,6 +112,7 @@ paths:
           $ref: '#/components/responses/conflict_errors'
         default:
           $ref: '#/components/responses/default_errors'
+      x-page-description: Load a specific configuration version into the candidate configuration.
   '/config-versions:push':
     post:
       tags:
@@ -141,6 +144,7 @@ paths:
           $ref: '#/components/responses/conflict_errors'
         default:
           $ref: '#/components/responses/default_errors'
+      x-page-description: Push a specific configuration version to devices and/or containers.
   '/config-versions/candidate:push':
     post:
       tags:
@@ -205,6 +209,7 @@ paths:
           $ref: '#/components/responses/conflict_errors'
         default:
           $ref: '#/components/responses/default_errors'
+      x-page-description: Push the candidate configuration.
   /config-versions:
     get:
       tags:
@@ -244,6 +249,7 @@ paths:
           $ref: '#/components/responses/not_found'
         default:
           $ref: '#/components/responses/default_errors'
+      x-page-description: Retrieve a list of configuration versions.
   /config-versions/candidate:
     delete:
       tags:
@@ -267,6 +273,7 @@ paths:
           $ref: '#/components/responses/conflict_errors'
         default:
           $ref: '#/components/responses/default_errors'
+      x-page-description: Delete a candidate configuration.  Roll back to the running configuration.
   '/config-versions/{version}':
     get:
       tags:
@@ -296,6 +303,7 @@ paths:
           $ref: '#/components/responses/not_found'
         default:
           $ref: '#/components/responses/default_errors'
+      x-page-description: Get config by version.
   /config-versions/running:
     get:
       tags:
@@ -321,6 +329,7 @@ paths:
           $ref: '#/components/responses/not_found'
         default:
           $ref: '#/components/responses/default_errors'
+      x-page-description: Get the running configuration versions on each folder.
 tags:
 - name: Config Versions
   description: Load, compare and push configuration versions. Push config to make the candidate configuration the running configuration.
