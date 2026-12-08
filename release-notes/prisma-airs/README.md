@@ -2,7 +2,7 @@
 description: "API changes for Prisma AIRS AI Red Teaming and AI Model Security, newest first."
 icon: shield-halved
 layout:
-  width: default
+  width: wide
   title:
     visible: true
   description:

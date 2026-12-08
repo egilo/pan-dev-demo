@@ -2,7 +2,7 @@
 description: "Changes to the Strata Cloud Manager configuration APIs used to configure Prisma Access, newest first."
 icon: network-wired
 layout:
-  width: default
+  width: wide
   title:
     visible: true
   description:
