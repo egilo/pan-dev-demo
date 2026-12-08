@@ -1,6 +1,6 @@
 ---
+description: "Tenant service groups (TSGs) contain service accounts. Each TSG is identified by its tsg_id, which you use as the access token scope."
 keywords: ["TSG", "tsg_id", "tenant service group"]
-description: "Tenant Service Groups (TSGs) are used to contain service accounts."
 icon: sitemap
 ---
 

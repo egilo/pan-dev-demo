@@ -1,6 +1,6 @@
 ---
+description: "Start here to build machine identity (MIM) integrations for Next-Gen Trust Security, Certificate Manager (formerly Venafi TLS Protect) and Workload Identity Manager."
 keywords: ["Venafi", "MIM", "TLS Protect", "Machine Identity Management"]
-description: "Start here to build machine identity integrations for Palo Alto Networks Certificate Manager and Next-Gen Trust Security using the connector frameworks, SDKs, and design patterns."
 ---
 
 # Machine Identity Management (MIM) developer documentation

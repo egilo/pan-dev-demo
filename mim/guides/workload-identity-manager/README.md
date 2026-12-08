@@ -1,6 +1,6 @@
 ---
+description: "Workload Identity Manager (WIM), formerly Firefly: a lightweight, containerized issuer for just-in-time workload certificates."
 keywords: ["WIM", "Workload Identity Manager", "Firefly"]
-description: "Congratulations!  You've just taken an important step toward simplifying machine identity management and improving security for your organization."
 ---
 
 # Introduction to Workload Identity Manager
