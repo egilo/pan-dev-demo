@@ -24,7 +24,9 @@ layout:
 
 Find comprehensive developer documentation, API references, SDKs, and guides for the Palo Alto Networks platform: everything you need to build integrations and automate security workflows.
 
-<a href="https://app.gitbook.com/s/Y3ELhDaL69xay1dETMdc/" class="button primary" data-icon="shield-halved">Prisma AIRS</a> <a href="https://app.gitbook.com/s/q1x95ylgss6wp0JkicqK/" class="button secondary" data-icon="network-wired">SASE Configuration</a> <a href="https://app.gitbook.com/s/zGhuDXg42aaACe6zK7VB/" class="button secondary" data-icon="key">Machine Identity</a>
+<button type="button" class="button primary large" data-action="ask" data-icon="gitbook-assistant">Ask anything about the Prisma AIRS, SASE and Machine Identity APIs...</button>
+
+<button type="button" class="button secondary medium" data-action="ask" data-query="How do I scan a prompt for prompt injection with the AI Runtime Scan API?" data-icon="shield-halved">Scan a prompt for prompt injection</button> <button type="button" class="button secondary medium" data-action="ask" data-query="How do I get an OAuth access token for the Strata Cloud Manager APIs using my TSG ID?" data-icon="lock">Get an SCM access token</button> <button type="button" class="button secondary medium" data-action="ask" data-query="How do I create an address object and push the candidate configuration in Strata Cloud Manager?" data-icon="network-wired">Create and push address objects</button> <button type="button" class="button secondary medium" data-action="ask" data-query="How do I request a certificate with the Certificate Manager SaaS API?" data-icon="key">Request a certificate</button>
 
 {% columns %}
 {% column %}
@@ -128,12 +130,6 @@ curl -X POST 'https://api.venafi.cloud/outagedetection/v1/certificaterequests' \
 <a href="https://app.gitbook.com/s/zGhuDXg42aaACe6zK7VB/" class="button secondary" data-icon="arrow-right">Machine Identity docs</a>
 {% endtab %}
 {% endtabs %}
-
-## Ask the docs
-
-Every page on this site is indexed for the built-in AI assistant. Ask a question in plain language and get an answer grounded in the references, with links to the sources.
-
-<button type="button" class="button secondary" data-action="ask" data-query="How do I detect prompt injection with Prisma AIRS?" data-icon="gitbook-assistant">How do I detect prompt injection?</button> <button type="button" class="button secondary" data-action="ask" data-query="How do I authenticate to Strata Cloud Manager APIs?" data-icon="gitbook-assistant">How do I authenticate to SCM?</button> <button type="button" class="button secondary" data-action="ask" data-query="How do I sign code with Code Sign Manager and SignTool?" data-icon="gitbook-assistant">How do I sign code?</button>
 
 ## Community and resources
 
