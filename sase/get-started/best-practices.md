@@ -3,7 +3,7 @@ description: "The Strata Cloud Manager (SCM) API provides a unified, consistent 
 icon: star
 ---
 
-# API best practices
+# Strata Cloud Manager API best practices
 
 The **Strata Cloud Manager (SCM) API** provides a unified and consistent framework for automating the management and monitoring of your Palo Alto Networks security infrastructure.
 

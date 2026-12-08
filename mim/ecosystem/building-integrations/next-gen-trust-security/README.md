@@ -2,7 +2,7 @@
 description: "Build machine identity integrations for Next-Gen Trust Security (NGTS) in Palo Alto Networks Strata Cloud Manager, including what carries over from Certificate Manager SaaS."
 ---
 
-# Building for Next-Gen Trust Security
+# Building integrations for Next-Gen Trust Security
 
 Next-Gen Trust Security (NGTS) delivers machine identity management inside **Palo Alto Networks Strata Cloud Manager (SCM)**. It shares the certificate lifecycle and the connector frameworks with Certificate Manager SaaS, but identity, access, and resource ownership are handled by Strata Cloud Manager rather than by the certificate platform itself.
 

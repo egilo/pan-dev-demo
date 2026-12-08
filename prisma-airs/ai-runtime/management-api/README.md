@@ -3,7 +3,7 @@ icon: gear
 description: "Automate security profiles, API keys, applications, custom topics and scan logs."
 ---
 
-# Management API
+# AI Runtime Management API
 
 The Prisma AIRS management APIs are designed to give you powerful, automated control over your Prisma AIRS AI Runtime: API intercept. With management APIs, you can manage applications, API keys, security profiles, and custom topics programmatically, instead of [through Strata Cloud Manager](https://docs.paloaltonetworks.com/ai-runtime-security/administration/prevent-network-security-threats/airs-apirs-manage-api-keys-profile-apps) as before.
 

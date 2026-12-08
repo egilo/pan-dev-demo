@@ -2,7 +2,7 @@
 description: "Requirements and design considerations for building a certification-ready Application Delivery Controller (ADC) machine identity solution."
 ---
 
-# Requirements & Considerations
+# ADC design pattern: requirements & considerations
 
 When developing **ADC** solutions for Certificate Manager SaaS, you should always build with the goal of certification in mind.
 

@@ -3,7 +3,7 @@ icon: bolt
 description: "Secure AI applications, models, data and agents with real-time scanning of prompts and responses."
 ---
 
-# AI Runtime: API Intercept
+# AI Runtime: API Intercept overview
 
 **Prisma AIRS AI Runtime API** is a threat detection service designed to secure AI applications. It helps discover and protect applications using REST APIs by embedding Security-as-Code directly into your source code.
 

@@ -2,7 +2,7 @@
 description: "Functional test cases for validating a management-layer machine identity solution against its requirements."
 ---
 
-# Functional Testing
+# Management layer design pattern: functional testing
 
 During development of your **Management Layer** solution, you should keep the following functional tests in mind for this design pattern. The test cases listed below are directly related to the [requirements and considerations](requirements.md) outlined for this use case.
 

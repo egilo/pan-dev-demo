@@ -3,7 +3,7 @@ icon: python
 description: "Scan prompts and responses from Python with the aisecurity SDK."
 ---
 
-# Runtime Python SDK
+# AI Runtime Python SDK
 
 Prisma AIRS AI Runtime API Python SDK simplifies the integration of advanced AI security scanning capabilities into Python applications.
 

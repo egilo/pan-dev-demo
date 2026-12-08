@@ -2,7 +2,7 @@
 description: "Requirements and design considerations for building a certification-ready web or application server machine identity solution."
 ---
 
-# Requirements & Considerations
+# Web app server design pattern: requirements & considerations
 
 When developing an **Web or App Server** solution for Certificate Manager SaaS, you should always build with the goal of certification in mind.
 

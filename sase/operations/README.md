@@ -3,7 +3,7 @@ icon: arrows-rotate
 description: "Load, push and track configuration versions and jobs."
 ---
 
-# Configuration Operations
+# Configuration Operations API
 
 The Operations APIs are used to manage Strata Cloud Manager configurations. You use these APIs to
 create candidate configurations, load configuration versions, push configurations, and manage

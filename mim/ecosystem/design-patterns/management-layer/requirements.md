@@ -2,7 +2,7 @@
 description: "When developing Management Layer solutions for Certificate Manager - SaaS, you should always build with the goal of certification in mind."
 ---
 
-# Requirements & Considerations
+# Management layer design pattern: requirements & considerations
 
 When developing **Management Layer** solutions for Certificate Manager - SaaS, you should always build with the goal of certification in mind.
 

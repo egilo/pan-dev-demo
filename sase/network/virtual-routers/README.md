@@ -3,7 +3,7 @@ icon: route
 description: "Configure virtual routers for your SASE deployments."
 ---
 
-# Virtual Routers
+# Virtual Routers API
 
 Virtual routers handle legacy routing configuration for cloud-managed deployments.
 

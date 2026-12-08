@@ -1,4 +1,5 @@
 ---
+keywords: ["Strata Cloud Manager", "SCM", "Prisma Access", "SASE"]
 description: "Configure Prisma Access through Strata Cloud Manager: operations, setup, network, deployment, identity, GlobalProtect, objects and security."
 icon: network-wired
 cover: .gitbook/assets/hero-sase.png

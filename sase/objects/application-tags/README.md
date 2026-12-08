@@ -3,7 +3,7 @@ icon: tags
 description: "List and manage application tags."
 ---
 
-# Application Tags
+# Application Tags API
 
 Application tags classify applications so you can match them in policy.
 

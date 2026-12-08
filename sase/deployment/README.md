@@ -3,7 +3,7 @@ icon: globe
 description: "Remote networks, service connections, bandwidth and internal DNS."
 ---
 
-# Network Deployment
+# Network Deployment API
 
 Welcome to the Configuration Deployment APIs. You use these APIs to configure your deployments.
 Here, you can configure:

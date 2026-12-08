@@ -8,7 +8,7 @@
 
 ## Developer guides <a href="#guides" id="guides"></a>
 
-* [Next-Gen Trust Security](guides/next-gen-trust-security/README.md)
+* [Next-Gen Trust Security developer guide](guides/next-gen-trust-security/README.md "Next-Gen Trust Security")
   * [Getting started with the NGTS API](guides/next-gen-trust-security/getting-started.md)
   * [Certificate operations using vCert and a service account](guides/next-gen-trust-security/vcert-service-account.md)
   * [Importing private keys via API (PKCS8)](guides/next-gen-trust-security/importing-private-keys-pkcs8.md)
@@ -46,7 +46,7 @@
   * [VenafiPS](guides/libraries-sdks-and-tools/venafips.md)
   * [Adaptable Framework](guides/libraries-sdks-and-tools/adaptable-framework/README.md)
     * [Prerequisites](guides/libraries-sdks-and-tools/adaptable-framework/prerequisites.md)
-    * [Overview](guides/libraries-sdks-and-tools/adaptable-framework/overview.md)
+    * [Adaptable Framework overview](guides/libraries-sdks-and-tools/adaptable-framework/overview.md "Overview")
     * [Writing Adaptable Drivers](guides/libraries-sdks-and-tools/adaptable-framework/writing-drivers.md)
     * [Submitting/Updating](guides/libraries-sdks-and-tools/adaptable-framework/submitting-driver.md)
     * [Managing Your Repo](guides/libraries-sdks-and-tools/adaptable-framework/managing-repo.md)
@@ -57,27 +57,27 @@
   * [Machine Identity Concepts](ecosystem/design-patterns/concepts.md)
   * [Guidelines & Best Practices](ecosystem/design-patterns/guidelines.md)
   * [ADC](ecosystem/design-patterns/adc/README.md)
-    * [Requirements & Considerations](ecosystem/design-patterns/adc/requirements.md)
-    * [Getting Started](ecosystem/design-patterns/adc/getting-started.md)
-    * [Functional Testing](ecosystem/design-patterns/adc/testing.md)
+    * [ADC design pattern: requirements & considerations](ecosystem/design-patterns/adc/requirements.md "Requirements & considerations")
+    * [ADC design pattern: getting started](ecosystem/design-patterns/adc/getting-started.md "Getting started")
+    * [ADC design pattern: functional testing](ecosystem/design-patterns/adc/testing.md "Functional testing")
   * [Cloud WAF](ecosystem/design-patterns/cloud-waf/README.md)
-    * [Requirements & Considerations](ecosystem/design-patterns/cloud-waf/requirements.md)
-    * [Getting Started](ecosystem/design-patterns/cloud-waf/getting-started.md)
-    * [Functional Testing](ecosystem/design-patterns/cloud-waf/testing.md)
+    * [Cloud WAF design pattern: requirements & considerations](ecosystem/design-patterns/cloud-waf/requirements.md "Requirements & considerations")
+    * [Cloud WAF design pattern: getting started](ecosystem/design-patterns/cloud-waf/getting-started.md "Getting started")
+    * [Cloud WAF design pattern: functional testing](ecosystem/design-patterns/cloud-waf/testing.md "Functional testing")
   * [Management Layer](ecosystem/design-patterns/management-layer/README.md)
-    * [Requirements & Considerations](ecosystem/design-patterns/management-layer/requirements.md)
-    * [Getting Started](ecosystem/design-patterns/management-layer/getting-started.md)
-    * [Functional Testing](ecosystem/design-patterns/management-layer/testing.md)
+    * [Management layer design pattern: requirements & considerations](ecosystem/design-patterns/management-layer/requirements.md "Requirements & considerations")
+    * [Management layer design pattern: getting started](ecosystem/design-patterns/management-layer/getting-started.md "Getting started")
+    * [Management layer design pattern: functional testing](ecosystem/design-patterns/management-layer/testing.md "Functional testing")
     * [Additional Resources](ecosystem/design-patterns/management-layer/resources.md)
   * [Web App Server](ecosystem/design-patterns/web-app-server/README.md)
-    * [Requirements & Considerations](ecosystem/design-patterns/web-app-server/requirements.md)
-    * [Getting Started](ecosystem/design-patterns/web-app-server/getting-started.md)
-    * [Functional Testing](ecosystem/design-patterns/web-app-server/testing.md)
+    * [Web app server design pattern: requirements & considerations](ecosystem/design-patterns/web-app-server/requirements.md "Requirements & considerations")
+    * [Web app server design pattern: getting started](ecosystem/design-patterns/web-app-server/getting-started.md "Getting started")
+    * [Web app server design pattern: functional testing](ecosystem/design-patterns/web-app-server/testing.md "Functional testing")
 * [Building Integrations](ecosystem/building-integrations/README.md)
-  * [Next-Gen Trust Security](ecosystem/building-integrations/next-gen-trust-security/README.md)
+  * [Building integrations for Next-Gen Trust Security](ecosystem/building-integrations/next-gen-trust-security/README.md "Next-Gen Trust Security")
     * [Adding NGTS Support to Your Integration](ecosystem/building-integrations/next-gen-trust-security/ngts-support.md)
-  * [Certificate Manager SaaS](ecosystem/building-integrations/cm-saas.md)
-  * [Certificate Manager Self-Hosted](ecosystem/building-integrations/certificate-manager-self-hosted/README.md)
+  * [Building integrations for Certificate Manager SaaS](ecosystem/building-integrations/cm-saas.md "Certificate Manager SaaS")
+  * [Building integrations for Certificate Manager Self-Hosted](ecosystem/building-integrations/certificate-manager-self-hosted/README.md "Certificate Manager Self-Hosted")
     * [Adaptable App Drivers](ecosystem/building-integrations/certificate-manager-self-hosted/tpp-adaptable.md)
   * [Integration Best Practices](ecosystem/building-integrations/best-practices.md)
 * [Contributing to the Marketplace](ecosystem/marketplace/README.md)
@@ -85,12 +85,13 @@
 
 ## API reference <a href="#api" id="api"></a>
 
-* [Overview](api-reference/README.md)
-* [Next-Gen Trust Security](api-reference/next-gen-trust-security/README.md)
+* [Machine Identity API overview](api-reference/README.md "Overview")
+* [Next-Gen Trust Security API](api-reference/next-gen-trust-security/README.md)
   * ```yaml
     type: builtin:openapi
     props:
-      models: true
+      models: false
+      grouping: by-operation
       downloadLink: true
     dependencies:
       spec:
@@ -98,11 +99,12 @@
           kind: openapi
           spec: mim-next-gen-trust-security
     ```
-* [Certificate Manager SaaS](api-reference/certificate-manager-saas/README.md)
+* [Certificate Manager SaaS API](api-reference/certificate-manager-saas/README.md)
   * ```yaml
     type: builtin:openapi
     props:
-      models: true
+      models: false
+      grouping: by-operation
       downloadLink: true
     dependencies:
       spec:
@@ -110,17 +112,18 @@
           kind: openapi
           spec: mim-certificate-manager-saas
     ```
-* [GraphQL API](api-reference/graphql/README.md)
-  * [Authentication](api-reference/graphql/authentication.md)
-  * [Your first query](api-reference/graphql/first-query.md)
-  * [Pagination](api-reference/graphql/pagination.md)
-  * [Error handling](api-reference/graphql/error-handling.md)
+* [Certificate Manager SaaS GraphQL API](api-reference/graphql/README.md "GraphQL API")
+  * [GraphQL API authentication](api-reference/graphql/authentication.md "Authentication")
+  * [GraphQL API: your first query](api-reference/graphql/first-query.md "Your first query")
+  * [GraphQL API pagination](api-reference/graphql/pagination.md "Pagination")
+  * [GraphQL API error handling](api-reference/graphql/error-handling.md "Error handling")
   * [Interactive Playground](https://mim.pan.dev/graphql-playground)
-* [Certificate Manager Self-Hosted](api-reference/certificate-manager-self-hosted/README.md)
+* [Certificate Manager Self-Hosted API](api-reference/certificate-manager-self-hosted/README.md)
   * ```yaml
     type: builtin:openapi
     props:
-      models: true
+      models: false
+      grouping: by-operation
       downloadLink: true
     dependencies:
       spec:

@@ -3,7 +3,7 @@ icon: network-wired
 description: "Reach internal AI endpoints securely without opening inbound firewall rules."
 ---
 
-# Network Channels API
+# AI Red Teaming Network Channels API
 
 Network Channels is a secure connection solution that enables AI Red Teaming to safely access and analyze your internal endpoints without requiring firewall rules for specific IP addresses or opening inbound ports. This enterprise-grade solution puts you in complete control of the connection, allowing you to initiate and terminate access at will while maintaining your security perimeter.
 

@@ -1,4 +1,5 @@
 ---
+keywords: ["Venafi", "MIM", "TLS Protect", "Machine Identity Management"]
 description: "Docs, APIs and guides to discover, deploy and manage the certificates and keys that authenticate machines, applications and services."
 icon: key
 cover: .gitbook/assets/hero-mim.png

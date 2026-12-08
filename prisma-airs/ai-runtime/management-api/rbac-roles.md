@@ -2,7 +2,7 @@
 icon: user-lock
 ---
 
-# OAuth 2.0 and RBAC roles
+# AI Runtime OAuth 2.0 and RBAC roles
 
 Role-Based Access Control (RBAC) in Strata Cloud Manager now allows you to enforce granular permissions for the Prisma AIRS AI Runtime APIs. For a comprehensive overview of Strata Cloud Manager roles, refer to the [Roles Overview](https://app.gitbook.com/s/q1x95ylgss6wp0JkicqK/guides/get-started/roles) document.
 

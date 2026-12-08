@@ -3,7 +3,7 @@ icon: id-badge
 description: "Authentication profiles, LDAP, RADIUS, SAML, Kerberos and certificate profiles."
 ---
 
-# Identity Services
+# Identity Services API
 
 Welcome to the Configuration Identity APIs. You can use these APIs to manage your identity services
 so that only certain users can access the right data on your network.

@@ -2,7 +2,7 @@
 description: "Functional test cases for validating an Application Delivery Controller (ADC) machine identity solution against its requirements."
 ---
 
-# Functional Testing
+# ADC design pattern: functional testing
 
 During development of your **ADC** solution, you should keep the following functional tests in mind for this design pattern. The test cases listed below are directly related to the [requirements and considerations](requirements.md) outlined for this use case.
 

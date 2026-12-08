@@ -2,7 +2,7 @@
 description: "Start building a web or application server machine identity solution\u2014prerequisites and the high-level development process."
 ---
 
-# Getting Started
+# Web app server design pattern: getting started
 
 If you've made it here, you should already have a general understanding about [Web or App Servers and how they use machine identities](README.md) and you're ready to get started developing your **App Server** solution.
 

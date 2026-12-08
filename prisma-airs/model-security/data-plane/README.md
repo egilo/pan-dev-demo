@@ -3,7 +3,7 @@ description: "Submit scans of models and other AI artifacts, and retrieve result
 icon: radar
 ---
 
-# Data Plane API
+# AI Model Security Data Plane API
 
 The Data Plane handles submitting scans and retrieving scan results, rule evaluations, violations, findings, attack chains, and per-file results for any artifact type covered by a Supply Chain Security Group. Every scan is submitted against a specific security group.
 

@@ -2,7 +2,7 @@
 description: "Start building an Application Delivery Controller (ADC) machine identity solution\u2014prerequisites and the high-level development process."
 ---
 
-# Getting Started
+# ADC design pattern: getting started
 
 If you've made it here, you should already have a general understanding about [ADCs and how they use machine identities](README.md) and you're ready to get started developing your **ADC** solution.
 

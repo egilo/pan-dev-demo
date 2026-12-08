@@ -2,7 +2,7 @@
 description: "Functional test cases for validating a web or application server machine identity solution against its requirements."
 ---
 
-# Functional Testing
+# Web app server design pattern: functional testing
 
 During development of your **Web or App Server** solution, you should keep the following functional tests in mind for this design pattern. The test cases listed below are directly related to the [requirements and considerations](requirements.md) outlined for this use case.
 

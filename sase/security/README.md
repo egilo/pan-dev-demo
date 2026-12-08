@@ -3,7 +3,7 @@ icon: shield-halved
 description: "Security rules, profiles, decryption and URL filtering."
 ---
 
-# Security Services
+# Security Services API
 
 Welcome to the configuration Security Services APIs. You can use these APIs to define how you want
 to [enforce platform traffic](https://docs.paloaltonetworks.com/strata-cloud-manager/getting-started/manage-configuration-ngfw-and-prisma-access/security-services).

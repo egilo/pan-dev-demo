@@ -2,7 +2,7 @@
 description: "How to handle errors and partial responses from the Certificate Manager GraphQL API."
 ---
 
-# Error Handling
+# GraphQL API error handling
 
 GraphQL handles errors differently from REST APIs. This page explains the error response format and how to handle common scenarios.
 

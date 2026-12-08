@@ -3,7 +3,7 @@ description: "REST and GraphQL APIs for Next-Gen Trust Security, Certificate Man
 icon: brackets-curly
 ---
 
-# API reference
+# Machine Identity API overview
 
 Machine Identity Management exposes three REST APIs and one GraphQL API. Every REST reference on this site is generated from the product's OpenAPI specification and includes a **Test it** panel, so you can send requests from the browser.
 

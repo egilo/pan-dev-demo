@@ -1,4 +1,5 @@
 ---
+keywords: ["TSG", "tsg_id", "tenant service group"]
 description: "Tenant Service Groups (TSGs) are used to contain service accounts."
 icon: sitemap
 ---

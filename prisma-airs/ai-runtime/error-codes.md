@@ -2,7 +2,7 @@
 icon: triangle-exclamation
 ---
 
-# Error codes
+# AI Runtime error codes
 
 This page specifies the error codes for the Prisma AIRS AI Network: API intercept scan APIs.
 An error response in the API appears in the following format:

@@ -2,7 +2,7 @@
 description: "Guidelines and expected behaviors shared across all Adaptable Framework driver types (CA, Application, Log, Workflow) for Certificate Manager Self-Hosted."
 ---
 
-# Overview
+# Adaptable Framework overview
 
 Consider the following guidelines and expected behaviors, which apply generally to all types of Adaptable Framework drivers (CA, Application, Log, Workflow, etc.).
 

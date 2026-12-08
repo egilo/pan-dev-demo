@@ -14,3 +14,9 @@ API references are rendered from OpenAPI specs registered in the GitBook organiz
 (`builtin:openapi` entries in each `SUMMARY.md`); the specs themselves are pulled from
 the public [pan.dev repository](https://github.com/PaloAltoNetworks/pan.dev/tree/master/openapi-specs)
 and from `mim.pan.dev/downloads/openapi/`.
+
+## Patched OpenAPI specs
+
+`openapi/` holds copies of seven specs with search fixes (exact `x-page-title` on tags GitBook was splitting, and
+search-friendly tag descriptions). GitBook reads these copies from this repo; the other specs still load straight from
+pan.dev and mim.pan.dev. Re-run `patch_specs.py` against a fresh download to pick up upstream changes.

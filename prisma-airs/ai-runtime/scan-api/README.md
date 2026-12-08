@@ -3,7 +3,7 @@ description: "Scan prompts and responses in real time, synchronously or asynchro
 icon: magnifying-glass-chart
 ---
 
-# Scan API
+# AI Runtime Scan API
 
 The Scan API is the data path of Prisma AIRS AI Runtime: API Intercept. Send a prompt, a model response, or both, together with the name or ID of an AI security profile, and get back a verdict (`allow` or `block`), a category (`benign` or `malicious`), and the detections that fired.
 

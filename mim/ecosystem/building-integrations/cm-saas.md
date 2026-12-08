@@ -2,7 +2,7 @@
 description: "Build integrations for Certificate Manager SaaS as containerized connectors run by a VSatellite, or as direct API clients."
 ---
 
-# Building for Certificate Manager SaaS
+# Building integrations for Certificate Manager SaaS
 
 Certificate Manager SaaS (formerly TLS Protect Cloud) is the multi-tenant, cloud-hosted platform for machine identity management. Integrations run either as **connectors** — Go web services packaged as containers and executed by a VSatellite inside your network — or as direct **API** clients.
 

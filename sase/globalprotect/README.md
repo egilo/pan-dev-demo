@@ -3,7 +3,7 @@ icon: mobile-screen
 description: "Configure GlobalProtect agents, apps and infrastructure for mobile users."
 ---
 
-# GlobalProtect
+# GlobalProtect API
 
 Welcome to the Mobile Agent configuration APIs. Use these APIs to configure your GlobalProtect
 agents, applications, infrastructure and more. To learn more about configuring GlobalProtect, see

@@ -3,7 +3,7 @@ icon: python
 description: "Manage Prisma AIRS AI Runtime resources from Python."
 ---
 
-# Management Python SDK
+# AI Runtime Management Python SDK
 
 This Python SDK provides convenient access to the Palo Alto Networks AI Runtime Security Management API for Python applications. This SDK enables you to programmatically manage AI security profiles, API keys, DLP profiles, customer applications, custom topics, OAuth tokens, and deployment profiles.
 

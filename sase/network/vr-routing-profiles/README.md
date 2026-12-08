@@ -3,7 +3,7 @@ icon: diagram-project
 description: "Manage the routing profiles used by virtual routers."
 ---
 
-# VR Routing Profiles
+# VR Routing Profiles API
 
 Routing profiles (BGP, OSPF, filters, redistribution and more) that virtual routers reference.
 

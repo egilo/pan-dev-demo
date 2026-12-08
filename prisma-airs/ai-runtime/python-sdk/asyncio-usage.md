@@ -1,4 +1,4 @@
-# Asyncio usage
+# AI Runtime Python SDK: asyncio usage
 
 This page covers the key use cases of the Prisma AIRS AI Runtime API Python SDK asyncio scan types with synchronous and asynchronous methods.
 It scans AI applications and agents, AI models, and AI data to detect and mitigate threats such as prompt injection, URL filtering, and sensitive data.

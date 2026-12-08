@@ -2,7 +2,7 @@
 description: "How cursor-based pagination works in the Certificate Manager GraphQL API using the Connection pattern."
 ---
 
-# Pagination
+# GraphQL API pagination
 
 Most list queries in the Certificate Manager GraphQL API return paginated results using the **Connection pattern** — a standard GraphQL approach for cursor-based pagination. This page explains how it works and how to page through results.
 

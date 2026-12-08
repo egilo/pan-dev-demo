@@ -2,7 +2,7 @@
 description: "What Next-Gen Trust Security (NGTS) is, what you can automate with its REST API, and where to start as a developer."
 ---
 
-# Next-Gen Trust Security overview
+# Next-Gen Trust Security developer guide
 
 Next-Gen Trust Security (NGTS) is Palo Alto Networks' machine identity management service, delivered on Strata Cloud Manager (SCM). It helps you discover, monitor, and automate the lifecycle of your TLS keys and certificates so you can prevent outages and enforce consistent policy across the data center, the cloud, and everywhere in between.
 

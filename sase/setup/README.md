@@ -3,7 +3,7 @@ icon: folder-tree
 description: "Manage devices, folders, labels, snippets and variables."
 ---
 
-# Configuration Setup
+# Configuration Setup API
 
 Welcome to the Configuration Setup APIs. You use these APIs to create and manage devices, folders,
 labels, snippets, and variables.

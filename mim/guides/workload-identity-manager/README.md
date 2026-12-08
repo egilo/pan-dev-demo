@@ -1,4 +1,5 @@
 ---
+keywords: ["WIM", "Workload Identity Manager", "Firefly"]
 description: "Congratulations!  You've just taken an important step toward simplifying machine identity management and improving security for your organization."
 ---
 

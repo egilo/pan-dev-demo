@@ -1,4 +1,5 @@
 ---
+keywords: ["Venafi", "MIM", "TLS Protect", "Machine Identity Management"]
 description: "Start here to build machine identity integrations for Palo Alto Networks Certificate Manager and Next-Gen Trust Security using the connector frameworks, SDKs, and design patterns."
 ---
 

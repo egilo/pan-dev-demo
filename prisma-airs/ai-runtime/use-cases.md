@@ -3,7 +3,7 @@ icon: list-check
 description: "Working examples for every Prisma AIRS AI Runtime detection: prompt injection, DLP, malicious URLs and code, toxic content, agent threats and more."
 ---
 
-# Use cases
+# AI Runtime use cases
 
 This document outlines key use cases for Prisma AIRS AI Runtime API intercept detection features.
 Each use case includes the sample code or API requests, API security profile configurations, along with the expected responses. The use cases demonstrate how to leverage Prisma AIRS AI Runtime: API intercept for enhanced protection.

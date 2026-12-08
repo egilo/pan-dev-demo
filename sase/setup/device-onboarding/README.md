@@ -3,7 +3,7 @@ icon: laptop-arrow-down
 description: "Onboard and manage cloud-managed devices and sites."
 ---
 
-# Device Onboarding
+# Device Onboarding API
 
 Use the Device Onboarding APIs to register firewalls with Strata Cloud Manager and manage onboarding for your deployments.
 

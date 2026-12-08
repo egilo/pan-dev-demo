@@ -2,7 +2,7 @@
 description: "Learn the core concepts of GraphQL and how to use the Certificate Manager GraphQL API."
 ---
 
-# GraphQL API
+# Certificate Manager SaaS GraphQL API
 
 This guide introduces GraphQL for developers who are familiar with REST APIs but new to GraphQL. If you've already worked with GraphQL, skip ahead to [Authentication](authentication.md) or [Your First Query](first-query.md).
 

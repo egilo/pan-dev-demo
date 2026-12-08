@@ -2,7 +2,7 @@
 description: "Step-by-step walkthrough of making your first Certificate Manager GraphQL API queries and mutations."
 ---
 
-# Your First Query
+# GraphQL API: your first query
 
 This page walks you through making real API calls against the Certificate Manager GraphQL API. Each example includes the full query and the expected response shape.
 

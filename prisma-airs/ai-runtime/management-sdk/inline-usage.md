@@ -1,4 +1,4 @@
-# Inline (synchronous) usage
+# AI Runtime Management Python SDK: inline usage
 
 This page covers the key use cases of the Prisma AIRS Management API Python SDK with synchronous (inline) methods. It enables you to programmatically manage AI security profiles, API keys, DLP profiles, customer applications, custom topics, OAuth tokens, and deployment profiles.
 

@@ -1,9 +1,10 @@
 ---
+keywords: ["SCSG", "Supply Chain Security Groups"]
 icon: cube
 description: "Scan AI models and agent skills against a unified Supply Chain Security Group policy."
 ---
 
-# AI Model Security
+# AI Model Security overview
 
 Prisma AIRS AI Supply Chain Security lets customers scan AI artifacts, such as models and Agent Skills, against a single unified policy: the **Supply Chain Security Group (SCSG)**. Rather than maintaining separate configurations per artifact type, customers define one SCSG per workspace that governs scanning and enforcement across every artifact type it covers. The Supply Chain Security public API exposes this unified model end to end, letting customers submit scans, retrieve results, and manage their SCSGs programmatically from CI pipelines or any other custom workload.
 

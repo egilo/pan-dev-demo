@@ -3,7 +3,7 @@ icon: route
 description: "Configure logical routers for your SASE deployments."
 ---
 
-# Logical Routers
+# Logical Routers API
 
 Logical routers provide advanced routing (BGP, OSPF, static routes) for cloud-managed deployments.
 

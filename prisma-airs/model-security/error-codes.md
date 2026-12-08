@@ -2,7 +2,7 @@
 icon: triangle-exclamation
 ---
 
-# Error codes
+# AI Model Security error codes
 
 This document describes all HTTP status codes and error scenarios used across the Management Plane and Data Plane APIs. Error responses from the API are always returned in JSON structure so that clients can parse and handle different failure modes appropriately.
 An error response in the API appears in the following format:

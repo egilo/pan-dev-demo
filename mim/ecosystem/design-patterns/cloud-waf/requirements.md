@@ -2,7 +2,7 @@
 description: "Requirements and design considerations for building a certification-ready cloud Web Application Firewall (WAF) machine identity solution."
 ---
 
-# Requirements & Considerations
+# Cloud WAF design pattern: requirements & considerations
 
 When developing **Cloud WAF** solutions for Certificate Manager SaaS, you should always build with the goal of certification in mind.
 

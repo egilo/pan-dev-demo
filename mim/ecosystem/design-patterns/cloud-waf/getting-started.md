@@ -2,7 +2,7 @@
 description: "Start building a cloud Web Application Firewall (WAF) machine identity solution\u2014prerequisites and the high-level development process."
 ---
 
-# Getting Started
+# Cloud WAF design pattern: getting started
 
 If you've made it here, you should already have a general understanding about [Cloud WAFs and how they use machine identities](README.md) and you're ready to get started developing your **Cloud WAF** solution.
 

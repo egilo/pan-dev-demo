@@ -3,7 +3,7 @@ icon: user-secret
 description: "Automated LLM red teaming: run categorized attacks against your GenAI endpoints and get scored vulnerability reports."
 ---
 
-# AI Red Teaming
+# AI Red Teaming overview
 
 This Open API spec file represents the APIs available for the Prisma AIRS AI Red Teaming.
 

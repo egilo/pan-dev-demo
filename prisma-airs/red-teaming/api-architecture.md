@@ -2,7 +2,7 @@
 icon: sitemap
 ---
 
-# API architecture
+# AI Red Teaming API architecture
 
 The AI Red Teaming product contains a comprehensive security framework built on a multi-tenant architecture with Row Level Security (RLS) to ensure data isolation. Tenant Security Groups (TSG) provide additional isolation layers between tenants, while user-based access control is enforced across all endpoints to maintain proper authorization and permissions.
 

@@ -2,7 +2,7 @@
 description: "Build integrations for Certificate Manager Self-Hosted with the Adaptable Framework\u2014PowerShell drivers that run on the Self-Hosted server."
 ---
 
-# Building for Certificate Manager Self-Hosted
+# Building integrations for Certificate Manager Self-Hosted
 
 Certificate Manager Self-Hosted (formerly TLS Protect Datacenter, and before that Trust Protection Platform/TPP) runs in your own datacenter. Integrations are built with the **Adaptable Framework** — PowerShell scripts that run directly on the Self-Hosted server.
 

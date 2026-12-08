@@ -2,7 +2,7 @@
 description: "How to authenticate with the Certificate Manager GraphQL API using an API key."
 ---
 
-# Authentication
+# GraphQL API authentication
 
 All GraphQL API requests require an API key for authentication. This page covers how to obtain a key and use it in your requests.
 

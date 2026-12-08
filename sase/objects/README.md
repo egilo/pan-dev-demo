@@ -3,7 +3,7 @@ icon: cubes
 description: "Addresses, services, applications, tags, schedules and other policy building blocks."
 ---
 
-# Objects
+# Objects API
 
 Welcome to the Objects configuration APIs. Objects are policy building blocks that group discrete
 identities such as IP addresses, URLs, applications, or users. You can use these APIs to create and 
