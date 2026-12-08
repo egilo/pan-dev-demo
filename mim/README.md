@@ -1,6 +1,6 @@
 ---
-description: "Machine Identity Management (MIM), formerly Venafi: docs, APIs and guides for Next-Gen Trust Security (TLS Protect), Certificate Manager and Workload Identity Manager."
-keywords: ["Venafi", "MIM", "TLS Protect", "Machine Identity Management"]
+description: "Machine Identity Management (MIM), formerly Venafi: docs, APIs and guides for Next-Gen Trust Security, Certificate Manager and Workload Identity Manager."
+keywords: ["Venafi", "MIM", "Machine Identity Management"]
 icon: key
 cover: .gitbook/assets/hero-mim.png
 coverY: 0
