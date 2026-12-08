@@ -1,0 +1,15 @@
+- tag: new
+  label: New
+  icon: sparkles
+- tag: updated
+  label: Updated
+  icon: arrows-rotate
+- tag: deprecated
+  label: Deprecated
+  icon: box-archive
+- tag: breaking
+  label: Breaking change
+  icon: triangle-exclamation
+- tag: ngts
+  label: Next-Gen Trust Security
+  icon: shield-keyhole

@@ -1,0 +1,18 @@
+- tag: new
+  label: New
+  icon: sparkles
+- tag: updated
+  label: Updated
+  icon: arrows-rotate
+- tag: deprecated
+  label: Deprecated
+  icon: box-archive
+- tag: breaking
+  label: Breaking change
+  icon: triangle-exclamation
+- tag: red-teaming
+  label: AI Red Teaming
+  icon: user-secret
+- tag: model-security
+  label: AI Model Security
+  icon: cube
