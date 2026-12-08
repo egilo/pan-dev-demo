@@ -21,6 +21,7 @@ tags:
   description: Address Groups
 - name: Addresses
   description: 'Address objects: create and manage the IP addresses, IP ranges, IP wildcard masks and FQDNs you reference in security policy.'
+  x-page-title: Address Objects
   x-page-description: 'Address objects: the IP addresses, ranges, wildcard masks and FQDNs used in security policy.'
 - name: Advanced Device Objects
   description: Advanced Device Objects
