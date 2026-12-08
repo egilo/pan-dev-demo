@@ -29,7 +29,7 @@ These entries come from the API release notes published on pan.dev for [AI Red T
 
 Additional endpoint and schema updates.
 
-See [Airt APIs](https://app.gitbook.com/s/Y3ELhDaL69xay1dETMdc/red-teaming/data-plane) for full details.
+See [API reference](https://app.gitbook.com/s/Y3ELhDaL69xay1dETMdc/red-teaming/data-plane) for full details.
 {% endupdate %}
 
 {% update date="2026-11-01" tags="updated,red-teaming" %}
@@ -37,7 +37,7 @@ See [Airt APIs](https://app.gitbook.com/s/Y3ELhDaL69xay1dETMdc/red-teaming/data-
 
 Additional endpoint and schema updates.
 
-See [Airt APIs](https://app.gitbook.com/s/Y3ELhDaL69xay1dETMdc/red-teaming/management-plane) for full details.
+See [API reference](https://app.gitbook.com/s/Y3ELhDaL69xay1dETMdc/red-teaming/management-plane) for full details.
 {% endupdate %}
 
 {% update date="2026-11-01" tags="new,red-teaming" %}
@@ -60,7 +60,7 @@ These APIs enable openAPI spec for AIRT Network Channels © 2025 Palo Alto Netwo
 
 </details>
 
-See [Airt APIs](https://app.gitbook.com/s/Y3ELhDaL69xay1dETMdc/red-teaming/network-channels) for full details.
+See [API reference](https://app.gitbook.com/s/Y3ELhDaL69xay1dETMdc/red-teaming/network-channels) for full details.
 {% endupdate %}
 
 {% update date="2026-11-01" tags="updated,model-security" %}
@@ -87,7 +87,7 @@ See [Airt APIs](https://app.gitbook.com/s/Y3ELhDaL69xay1dETMdc/red-teaming/netwo
 
 </details>
 
-See [Aims APIs](https://app.gitbook.com/s/Y3ELhDaL69xay1dETMdc/model-security/data-plane) for full details.
+See [API reference](https://app.gitbook.com/s/Y3ELhDaL69xay1dETMdc/model-security/data-plane) for full details.
 {% endupdate %}
 
 {% update date="2026-09-01" tags="updated,red-teaming" %}
@@ -116,7 +116,7 @@ See [Aims APIs](https://app.gitbook.com/s/Y3ELhDaL69xay1dETMdc/model-security/da
 
 </details>
 
-See [Airt APIs](https://app.gitbook.com/s/Y3ELhDaL69xay1dETMdc/red-teaming/data-plane) for full details.
+See [API reference](https://app.gitbook.com/s/Y3ELhDaL69xay1dETMdc/red-teaming/data-plane) for full details.
 {% endupdate %}
 
 {% update date="2026-09-01" tags="updated,red-teaming" %}
@@ -124,7 +124,7 @@ See [Airt APIs](https://app.gitbook.com/s/Y3ELhDaL69xay1dETMdc/red-teaming/data-
 
 Additional endpoint and schema updates. Updated from v0.7 to v0.86.
 
-See [Airt APIs](https://app.gitbook.com/s/Y3ELhDaL69xay1dETMdc/red-teaming/management-plane) for full details.
+See [API reference](https://app.gitbook.com/s/Y3ELhDaL69xay1dETMdc/red-teaming/management-plane) for full details.
 {% endupdate %}
 
 {% update date="2026-08-01" tags="new,model-security" %}
