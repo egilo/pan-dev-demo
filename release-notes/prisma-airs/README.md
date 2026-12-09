@@ -14,7 +14,7 @@ layout:
     visible: false
 ---
 
-# Prisma AIRS API release notes
+# Release notes
 
 Everything that ships in the Prisma AIRS APIs, newest first. Filter by product or change type with the tags, or subscribe to the RSS feed to get new entries automatically.
 

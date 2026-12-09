@@ -14,7 +14,7 @@ layout:
     visible: false
 ---
 
-# Machine Identity API release notes
+# Release notes
 
 Changes to the Machine Identity Management APIs, newest first. Subscribe to the RSS feed to get new entries automatically.
 

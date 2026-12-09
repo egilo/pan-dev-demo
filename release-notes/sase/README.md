@@ -14,7 +14,7 @@ layout:
     visible: false
 ---
 
-# SASE Configuration API release notes
+# Release notes
 
 Changes to the Strata Cloud Manager configuration APIs that configure Prisma Access (operations, setup, network, deployment, identity, GlobalProtect, objects and security), newest first. Filter by API area or change type with the tags, or subscribe to the RSS feed.
 
