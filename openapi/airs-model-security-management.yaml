@@ -3474,6 +3474,8 @@ tags:
 - name: Custom Rules
 - name: PyPI Authentication
   x-page-title: PyPI Authentication
+  x-page-description: 'PyPI authentication: get an authenticated Artifact Registry URL to install the Model Security SDK.'
+  description: 'PyPI authentication for the AI Model Security Python SDK: request a short-lived, authenticated Google Artifact Registry URL and use it as your pip index to install the SDK.'
 - name: Model Security Groups
 - name: Model Security Rule Instances
 - name: Model Security Rules
